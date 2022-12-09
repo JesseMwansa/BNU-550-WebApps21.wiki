@@ -101,4 +101,4 @@ If you are starting a new project, with a new database, use EF Core Code First.
 
 Which of the approaches are we using in the ASP.NET tutorials?
 
-Code First
+Code First and Database
