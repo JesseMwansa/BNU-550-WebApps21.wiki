@@ -4,27 +4,20 @@ Welcome to the BNU-550-WebApps21 wiki!
 ## Question 1 (12 marks) – Explain Git
 1. What is it?
    Git is free and open source software for distributed version control, handling projects and users to share.
-2. What is commit, push and pull
+2. What is commit, push and pull?
    Commit - a commit represents a snapshot of your repository at specific times.
    Push - used to upload local repository content to a remote repository.  
    Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.
-3. What is clone
+3. What is clone?
    Clone - used to point to an existing repository and make a copy of the repository in a new directory.
-4. What is branching
+4. What is branching?
    Branching - branching allows one to encapsulate new changes in a seperate version of the main repository.
-5. What is a pull request
+5. What is a pull request?
    Pull Request- tells others about changes you've pushed to a branch in a repository and they can be reviewed.
-6. What is an Issue
+6. What is an Issue?
    Issue- lets you track your work where development happens
 
-1. Git is free and open source software for distributed version control, handling projects and users to share.
-2. Commit - a commit represents a snapshot of your repository at specific times.
-   Push - used to upload local repository content to a remote repository.  
-   Pull - used to fetch and download content from a remote repository and immediately update the local repository to match that content.
-   Clone - used to point to an existing repository and make a copy of the repository in a new directory.
-   Branching - branching allows one to encapsulate new changes in a seperate version of the main repository.
-   Pull Request- tells others about changes you've pushed to a branch in a repository and they can be reviewed.
-   Issue- lets you track your work where development happens
+
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 Removing redundant data without affecting how the resource is processed by the browser, includes removal of whitespace, comments and semi colons.
