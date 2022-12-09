@@ -18,7 +18,7 @@ Screenshot your code and working UI where appropriate
 [Code Link](https://github.com/JesseMwansa/BNU-550-WebApps21/tree/main/RazorPagesMovie)
 [Screenshot](https://raw.githubusercontent.com/JesseMwansa/BNU-550-WebApps21/main/RazorPagesMovie/listOfMovies.png)
 [screenshot](https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/RazorPagescode.png)
-[screenshot]https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/Screenshot%202022-11-03%20083304.png
+[screenshot](https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/Screenshot%202022-11-03%20083304.png)
 
  
 ## Task 2 MVC Movies (8 Marks)
