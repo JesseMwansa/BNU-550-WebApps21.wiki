@@ -15,10 +15,10 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[(https://github.com/JesseMwansa/BNU-550-WebApps21/tree/main/RazorPagesMovie)]
-[(https://raw.githubusercontent.com/JesseMwansa/BNU-550-WebApps21/main/RazorPagesMovie/listOfMovies.png)]
-[(https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/RazorPagescode.png)]
-[https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/Screenshot%202022-11-03%20083304.png]
+[Code Link](https://github.com/JesseMwansa/BNU-550-WebApps21/tree/main/RazorPagesMovie)
+[Screenshot](https://raw.githubusercontent.com/JesseMwansa/BNU-550-WebApps21/main/RazorPagesMovie/listOfMovies.png)
+[screenshot](https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/RazorPagescode.png)
+[screenshot]https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/Screenshot%202022-11-03%20083304.png
 
  
 ## Task 2 MVC Movies (8 Marks)
