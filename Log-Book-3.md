@@ -15,8 +15,10 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[(https://github.com/JesseMwansa/BNU-550-WebApps21/tree/main/RazorPagesMovie)]
+[(https://raw.githubusercontent.com/JesseMwansa/BNU-550-WebApps21/main/RazorPagesMovie/listOfMovies.png)]
+[(https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/RazorPagescode.png)]
+[https://github.com/JesseMwansa/BNU-550-WebApps21/blob/main/RazorPagesMovie/Screenshot%202022-11-03%20083304.png]
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -33,7 +35,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[(https://github.com/JesseMwansa/BNU-550-WebApps21/tree/main/MvcMovie)]
 [INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
 
 ## Task 3 Razor Pages Contoso (10 marks)
